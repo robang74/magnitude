@@ -1,5 +1,11 @@
 # @magnitudedev/cli
 
+## 0.3.8
+
+### Patch Changes
+
+- [#309](https://github.com/magnitudedev/magnitude/pull/309) [`5360997`](https://github.com/magnitudedev/magnitude/commit/5360997a3baace64c704cf8982ba12676d4419ef) Thanks [@najibninaba](https://github.com/najibninaba)! - Accept a per-request `cache_salt` that confines KV prefix cache reuse and in-flight prefill sharing to requests with the same salt.
+
 ## 0.3.7
 
 ### Patch Changes
